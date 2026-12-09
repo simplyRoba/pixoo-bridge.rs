@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.1.6](https://github.com/simplyRoba/pixoo-bridge.rs/compare/v1.1.5...v1.1.6) (2026-12-09)
+
+
+### Dependencies
+
+* bump httpmock from 0.8.3 to 0.9.0 ([3b85d24](https://github.com/simplyRoba/pixoo-bridge.rs/commit/3b85d24e871476e73572280db2d7cbb953362525))
+* bump rustls from 0.23.45 to 0.23.46 ([6ff3d3d](https://github.com/simplyRoba/pixoo-bridge.rs/commit/6ff3d3d21045b71819c24df84966b3a5ea15a0cb))
+* bump serde_json ([8a36091](https://github.com/simplyRoba/pixoo-bridge.rs/commit/8a36091dedcb38d39ece830484550e89a5501d72))
+* bump tokio ([81bd322](https://github.com/simplyRoba/pixoo-bridge.rs/commit/81bd322894207af900a0eebca0ae74b8d75829c8))
+* bump utoipa-swagger-ui ([2af366b](https://github.com/simplyRoba/pixoo-bridge.rs/commit/2af366bfc2d55c20f3d49f43d64d89c5bc46014d))
+* bump uuid from 1.28.0 to 1.29.3 ([b4df8d8](https://github.com/simplyRoba/pixoo-bridge.rs/commit/b4df8d8a2cc0f7a3ccea1a84c261ae425df7eff1))
+
 ## [1.1.5](https://github.com/simplyRoba/pixoo-bridge.rs/compare/v1.1.4...v1.1.5) (2026-10-13)
 
 
